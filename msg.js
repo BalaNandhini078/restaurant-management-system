@@ -1,0 +1,1 @@
+document.writeln("you are successfully sign up");
